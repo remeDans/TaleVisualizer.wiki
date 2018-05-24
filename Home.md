@@ -1,6 +1,19 @@
 Welcome to the TaleVisualicer wiki!
 
+# Resources - carpetas adicionales
 
-* **mipmap:** sirve para poner los iconos
-* *  mipmap-hdpi
+### **mipmap:** sirve para poner los iconos según el hdpi (creo que no tiene nada que ver con el tamaño de la pantalla)
+* * mipmap-hdpi: el tamaño del icono debe ser de 72x72 pixeles
+* * mipmap-mdpi: el tamaño del icono debe ser de 48x48 pixeles
+* * mipmap-xhdpi: el tamaño del icono debe ser de 96x96 pixeles
+* * mipmap-xxhdpi: el tamaño del icono debe ser de 144x144 pixeles
+* * mipmap-xxxhdpi: el tamaño del icono debe ser de 192x192 pixeles
+
+### **layout:** donde se ponen las interfaces de la aplicación, creo que depende de la resolución
+* * layout: es el general
+* * layout-large:
+* * layout-normal: creo que es el del mi5
+* * layout-small:
+* * layout-xlarge: pertenece a una tablet de 10 pulgadas
+
 

@@ -1,6 +1,6 @@
 Welcome to the TaleVisualicer wiki!
 
-# Resources - carpetas adicionales
+# Resources - carpetas adicionales (algunas de las que hay)
 
 ### **mipmap:** sirve para poner los iconos según el hdpi (creo que no tiene nada que ver con el tamaño de la pantalla)
 * * mipmap-hdpi: el tamaño del icono debe ser de 72x72 pixeles
@@ -15,5 +15,15 @@ Welcome to the TaleVisualicer wiki!
 * * layout-normal: creo que es el del mi5
 * * layout-small:
 * * layout-xlarge: pertenece a una tablet de 10 pulgadas
+
+# Variables especiales (algunas de ellas)
+### **Global variables:** puedes utilizar estas variables para utilizarla en toda la aplicación.
+** Inconvenientes: se pierde cuando se cierra la aplicación
+
+### **SharedPreferences:**es específico de la aplicación, es decir, los datos se pierden al realizar una de las siguientes opciones:
+* *al desinstalar la aplicación
+* *al borrar los datos de la aplicación (a través de Configuración)
+
+
 
 

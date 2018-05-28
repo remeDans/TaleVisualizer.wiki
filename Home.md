@@ -20,7 +20,7 @@ Welcome to the TaleVisualicer wiki!
 ### **Global variables:** puedes utilizar estas variables para utilizarla en toda la aplicación.
 Inconvenientes: se pierde cuando se cierra la aplicación
 
-### **SharedPreferences:**es específico de la aplicación, es decir, los datos se pierden al realizar una de las siguientes opciones:
+### **SharedPreferences:** es específico de la aplicación, es decir, los datos se pierden al realizar una de las siguientes opciones:
 * al desinstalar la aplicación
 * al borrar los datos de la aplicación (a través de Configuración)
 

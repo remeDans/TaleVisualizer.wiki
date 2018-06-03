@@ -24,8 +24,13 @@ Inconvenientes: se pierde cuando se cierra la aplicación
 * al desinstalar la aplicación
 * al borrar los datos de la aplicación (a través de Configuración)
 
-# Tamaño imagenes Google Play
+# Tamaño imagenes Google Play (Obligatorias)
 
 ### **Capturas de pantalla :**
-Archivo JPEG o PNG de 24 bits (no alfa). Longitud mínima para los laterales: 320 píxeles. Longitud máxima para los laterales: 3840 píxeles
+Telefono: Archivo JPEG o PNG de 24 bits (no alfa). Longitud mínima para los laterales: 320 píxeles. Longitud máxima para los laterales: 3840 píxeles
 
+### **Icono de alta resolución :**
+512 x 512, Archivo PNG de 32 bits (alfa)
+
+### **Imagen destacada :**
+1024 x 500, Archivo JPG o PNG de 24 bits (no alfa)

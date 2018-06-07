@@ -39,7 +39,7 @@ Telefono: Archivo JPEG o PNG de 24 bits (no alfa). Longitud mínima para los lat
 ## Option menu
 ### mainActivity.cs
 
-`using Android;
+`using Android;<br />
 using Android.App;
 using Android.OS;
 using Android.Views;

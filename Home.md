@@ -38,5 +38,47 @@ Telefono: Archivo JPEG o PNG de 24 bits (no alfa). Longitud mínima para los lat
 # Menus
 ## Option menu
 ### mainActivity.cs
+`using Android;
+using Android.App;
+using Android.OS;
+using Android.Views;
+using Android.Widget;
+
+public class MainActivity : Activity
+{ 
+    protected void OnCreate(Bundle savedInstanceState)
+    {
+        base.OnCreate(savedInstanceState);
+        SetContentView(Resource.Layout.activity_main);
+    }
+
+    public override bool OnCreateOptionsMenu(IMenu menu)
+    {
+        MenuInflater.Inflate(Resource.Menu.menu_main, menu);
+        return true;
+    }
+
+    public override bool OnOptionsItemSelected(IMenuItem item)
+    {
+        switch (item.ItemId)
+        {
+            case Resource.Id.item1:
+                Toast.MakeText(this, "Item 1 is Selected", ToastLength.Long).Show();
+                return true;
+
+            case Resource.Id.item2:
+                Toast.MakeText(this, "Item 2 is Selected", ToastLength.Long).Show();
+                return true;
+
+            case Resource.Id.item3:
+                Toast.MakeText(this, "Item 3 is Selected", ToastLength.Long).Show();
+                return true;
+
+            default:
+                return base.OnOptionsItemSelected(item);
+        }
+
+    } 
+}`
 ### mainLayout.xaml
 ### menumain.xml

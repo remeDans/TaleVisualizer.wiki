@@ -97,6 +97,7 @@ public class MainActivity : Activity
         style="@android:style/TextAppearance.DeviceDefault.Large"/>
 </LinearLayout>`
 ### menumain.xml
+
 `<?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:id="@+id/item1" android:title="Item1"/>

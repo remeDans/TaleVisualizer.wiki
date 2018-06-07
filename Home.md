@@ -40,10 +40,10 @@ Telefono: Archivo JPEG o PNG de 24 bits (no alfa). Longitud mínima para los lat
 ### mainActivity.cs
 
 `using Android;<br />
-using Android.App;
-using Android.OS;
-using Android.Views;
-using Android.Widget;
+using Android.App;<br />
+using Android.OS;<br />
+using Android.Views;<br />
+using Android.Widget;<br />
 
 public class MainActivity : Activity
 { 
@@ -81,6 +81,7 @@ public class MainActivity : Activity
 
     } 
 }`
+
 ### mainLayout.xaml
 `<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"

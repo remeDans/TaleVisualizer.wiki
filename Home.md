@@ -35,7 +35,7 @@ Telefono: Archivo JPEG o PNG de 24 bits (no alfa). Longitud mínima para los lat
 ### **Imagen destacada :**
 1024 x 500, Archivo JPG o PNG de 24 bits (no alfa)
 
-# Menus
+# Menus (Hay dos tipos más)
 ## Option menu
 ### mainActivity.cs
 `using Android;
@@ -81,4 +81,25 @@ public class MainActivity : Activity
     } 
 }`
 ### mainLayout.xaml
+`<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="2dp">
+
+    <TextView
+        android:text="Click the three dots appearing above in ActionBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/textView"
+        style="@android:style/TextAppearance.DeviceDefault.Large"/>
+</LinearLayout>`
 ### menumain.xml
+`<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/item1" android:title="Item1"/>
+    <item android:id="@+id/item2" android:title="Item2"/>
+    <item android:id="@+id/item3" android:title="Item3"/>
+</menu>`

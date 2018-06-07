@@ -38,6 +38,7 @@ Telefono: Archivo JPEG o PNG de 24 bits (no alfa). Longitud mínima para los lat
 # Menus (Hay dos tipos más)
 ## Option menu
 ### mainActivity.cs
+
 `using Android;
 using Android.App;
 using Android.OS;
@@ -88,7 +89,6 @@ public class MainActivity : Activity
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:padding="2dp">
-
     <TextView
         android:text="Click the three dots appearing above in ActionBar"
         android:layout_width="match_parent"

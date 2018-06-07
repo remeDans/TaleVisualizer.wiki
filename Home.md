@@ -37,6 +37,6 @@ Telefono: Archivo JPEG o PNG de 24 bits (no alfa). Longitud mínima para los lat
 
 # Menus
 ## Option menu
-mainActivity.cs
-mainLayout.xaml
-menumain.xml
+### mainActivity.cs
+### mainLayout.xaml
+### menumain.xml
